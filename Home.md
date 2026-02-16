@@ -23,9 +23,9 @@ Para la construccion de la red se implementaron los siguientes tipos de red:
 - WAN (simulada): Representada por el Cloud-PT, que simula la conexión hacia Internet.
 
 ## 4. Topología de Red
-La topología implementada en la solución corresponde a una topología en estrella. En este tipo de red, todos los dispositivos se conectan directamente a un punto central en el caso de este experimento al Switch 1, que se encarga de gestionar la comunicación entre ellos. A diferencia de otras topologías como la de Bus o Anillo donde los equipos comparten el mismo canal o dependen del paso de datos por cada nodo, en la topología en estrella cada conexión es independiente, lo que facilita la organización, el control y la detección de fallos en la red [3].
+La topología implementada en la solución corresponde a una topología en estrella. En este tipo de red, todos los dispositivos se conectan directamente a un punto central en el caso de este experimento al Switch 1, que se encarga de gestionar la comunicación entre ellos. A diferencia de otras topologías como la de Bus que comparten el mismo canal, en la topología en estrella cada conexión es independiente, lo que facilita la organización, el control y la detección de fallos en la red [3].
 
-En el diseño propuesto, el Switch1 cumple la función de dispositivo central, ya que a él se conectan directamente los computadores, el router inalámbrico y el segundo switch. Este segundo switch permite extender la red hacia el servidor, conservando la estructura jerárquica y centralizada. Esta implementación facilita la administración, el mantenimiento y la detección de fallos, además de permitir una comunicación más eficiente entre los dispositivos conectados. 
+En el diseño propuesto, el Switch 1 cumple la función de dispositivo central, ya que a él se conectan directamente los computadores (PC 1 Y PC 2), el Router inalámbrico (WRT300N) y el segundo switch (Switch 2). Este segundo switch permite extender la red hacia el servidor, manteniendo una estructura centralizada. Esta configuración hace que la red sea más fácil de administrar, permite identificar problemas más rapido y mejora la comunicación entre los dispositivos.
 
 ## 5. Arquitectura y Servicios
 
