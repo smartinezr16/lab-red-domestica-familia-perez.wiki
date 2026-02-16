@@ -1,4 +1,5 @@
-# Red Doméstica de Streaming - Familia Pérez
+# Red Doméstica de Streaming - Familia Pérez 
+## Presentado por: Daniel David Gutierrez, Manuel Cardozo, Santiago Martinez
 
 ## 1. Introducción
 Hoy en día, el acceso a servicios digitales como plataformas de streaming depende del correcto funcionamiento de las redes de comunicación y de una infraestructura bien diseñada. Los usuarios esperan experiencias rapidas y sin interrupciones, donde las aplicaciones respondan de manera casi inmediata y gestionen los datos de forma eficiente, ya que esto influye directamente en el rendimiento del servicio y en la satisfacción del cliente [1]. Para garantizar una conexión eficiente entre un usuario y un servidor remoto, es necesario comprender tanto la estructura física de la red como los protocolos que permiten la transmisión de datos.
@@ -26,10 +27,32 @@ Para la construccion de la red se implementaron los siguientes tipos de red:
 La topología implementada en la solución corresponde a una topología en estrella. En este tipo de red, todos los dispositivos se conectan directamente a un punto central en el caso de este experimento al Switch 1, que se encarga de gestionar la comunicación entre ellos. A diferencia de otras topologías como la de Bus que comparten el mismo canal, en la topología en estrella cada conexión es independiente, lo que facilita la organización, el control y la detección de fallos en la red [3].
 
 En el diseño propuesto, el Switch 1 cumple la función de dispositivo central, ya que a él se conectan directamente los computadores (PC 1 Y PC 2), el Router inalámbrico (WRT300N) y el segundo switch (Switch 2). Este segundo switch permite extender la red hacia el servidor, manteniendo una estructura centralizada. Esta configuración hace que la red sea más fácil de administrar, permite identificar problemas más rapido y mejora la comunicación entre los dispositivos.
+<img width="863" height="526" alt="topologia" src="https://github.com/user-attachments/assets/aab75677-caef-4e1a-82eb-4b951f544c4b" />
 
 ## 5. Arquitectura y Servicios
+La arquitectura implementada corresponde al modelo Cliente–Servidor.
+
+Este modelo es el mismo que se utiliza en Internet, donde múltiples usuarios (clientes) se conectan a servidores para solicitar y recibir información. En este caso, los computadores (PC1 Y PC2) y dispositivos móviles (Smartphone 1 y Smartphone 2) actúan como clientes que envían solicitudes que pasan por el Switch 1 y Switch 2 llegando al servidor web configurado en la red.
+
+Este modelo permite que varios clientes accedan simultáneamente a los servicios proporcionados por un servidor, lo cual es fundamental para aplicaciones modernas como plataformas de streaming [4].
+
+Servicios configurados:
+
+- DHCP: Activado en el router inalámbrico para asignar direcciones IP automáticamente a los dispositivos de la red.
+- HTTP: Activado en el servidor para permitir el acceso mediante navegador web.
+- Configuración IP (DHCP): En la red se utilizó DHCP en el router inalámbrico para asignar automáticamente direcciones IP a los dispositivos finales (PCs y smartphones), lo que simula el funcionamiento real de una red doméstica. 
+- Configuración IP (Static): El servidor fue configurado con una dirección IP estática para garantizar que mantuviera una dirección fija y accesible, permitiendo que los clientes pudieran conectarse siempre al mismo servicio web sin cambios en la dirección.
+<img width="873" height="267" alt="Static IP Server" src="https://github.com/user-attachments/assets/c788ef97-f03e-44e0-9a41-d7605857f676" />
 
 ## 6. Protocolos y Modelos
+En la implementación de la red se utilizaron principalmente los siguientes protocolos de seguridad y modelos de comunicación:
+
+- Modelo TCP/IP: Es el modelo base que permite la comunicación entre dispositivos en redes modernas. Organiza la transmisión de datos en diferentes capas, permitiendo que los equipos intercambien información correctamente dentro de la red.
+
+- ICMP: En este proyecto se empleó ICMP a través del comando ping para verificar la conectividad entre los dispositivos de la red doméstica y el servidor. El comando ping envía mensajes ICMP Echo Request al servidor y espera una respuesta ICMP Echo Reply. La recepción exitosa de estas respuestas confirmó que el servidor era alcanzable y que la comunicación en la red estaba funcionando correctamente [5]. Para validar la conectividad de la red, se realizó una prueba desde el dispositivo PC1 utilizando el comando "ping 192.168.0.50"
+<img width="878" height="318" alt="ICMP" src="https://github.com/user-attachments/assets/ed52fec4-f017-45b9-9643-b7752200df23" />
+
+- HTTP: Se utilizó el protocolo HTTP para acceder al servicio web configurado en el servidor. Este protocolo permitió que los clientes (PCs y dispositivos móviles) enviaran solicitudes y recibieran la página web simulada.
 
 ## 7. Validación de la Solución
 
@@ -43,3 +66,9 @@ En el diseño propuesto, el Switch 1 cumple la función de dispositivo central, 
 [2] Mozilla Developer Network (MDN), “Descripción general de HTTP,” MDN Web Docs. [En línea]. Disponible en: https://developer.mozilla.org/es/docs/Web/HTTP/Guides/Overview.
 
 [3] CloudMyLab, “Star Network Topology,” CloudMyLab Blog. [En línea]. Disponible en: https://blog.cloudmylab.com/star-network-topology.
+
+[4] InfraNetworking, “Modelo cliente-servidor,” InfraNetworking Blog. [En línea]. Disponible en: https://blog.infranetworking.com/modelo-cliente-servidor/#Importancia_del_modelo_cliente_servidor.
+
+[5] Dotcom-Monitor, “¿Qué es un ping (ICMP)?,” Dotcom-Monitor. [En línea]. Disponible en: https://www.dotcom-monitor.com/es/aprende-con-dotcom-monitor/glosario/que-es-un-ping-icmp/.
+
+
