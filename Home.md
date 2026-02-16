@@ -6,6 +6,14 @@ Hoy en día, el acceso a servicios digitales como plataformas de streaming depen
 En este reto, el equipo asume el rol de consultores de redes y comunicación de datos con el objetivo de diseñar una topología que conecte el hogar de la familia Pérez con el servicio remoto de la plataforma Disney+. Para ello, se construirá una topología de red funcional en Cisco Packet Tracer que incluya la red LAN/WLAN del hogar, la simulación de internet mediante el Cloud-PT y el centro de datos correspondiente. Finalmente, se evaluará el flujo de datos al rededor de la topología de red utilizando herramientas como el comando ping y el navegador web (web browser), verificando que la comunicación cumpla con los protocolos establecidos en los modelos OSI y TCP/IP.
 
 ## 2. Elementos de Red Utilizados
+Para la implementación de la red se utilizaron los siguientes dispositivos:
+
+- PC (PC0 y PC1): Dispositivos finales utilizados para probar la conectividad y acceder al servicio web.
+- Smartphones: Dispositivos móviles conectados mediante red inalámbrica (WLAN).
+- Switch 2960-24TT (Switch1 y Switch2): Dispositivos encargados de interconectar los equipos dentro de la red local.
+- Router inalámbrico WRT300N: Permite la conexión WiFi, la asignación automática de direcciones IP (DHCP) y la salida hacia la red simulada.
+- Server-PT: Servidor configurado con IP estática y servicio HTTP activo para simular la plataforma de streaming.
+- Cloud-PT: Representa la conexión a Internet dentro del entorno simulado.
 
 ## 3. Tipo de Redes Implementadas
 
