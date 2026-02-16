@@ -20,5 +20,3 @@
 
 ## 10. Referencias (Formato IEEE)
 
-## 11. Uso de Inteligencia Artificial
-
