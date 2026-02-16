@@ -18,7 +18,7 @@ Para la implementación de la red se utilizaron los siguientes dispositivos:
 ## 3. Tipo de Redes Implementadas
 Para la construccion de la red se implementaron los siguientes tipos de red:
 
-- LAN: Red local cableada que comunica PC(1 y 2), switch(1 y 2) y servidor.
+- LAN: Red local cableada que comunica PC(1 y 2), switch(1 y 2) y el servidor.
 - WLAN: Red inalámbrica creada por el router WRT300N para dispositivos móviles Smartphone(1 y 2).
 - WAN (simulada): Representada por el Cloud-PT, que simula la conexión hacia Internet.
 
