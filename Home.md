@@ -8,7 +8,7 @@ En este reto, el equipo asume el rol de consultores de redes y comunicación de 
 ## 2. Elementos de Red Utilizados
 Para la implementación de la red se utilizaron los siguientes dispositivos:
 
-- PC (PC0 y PC1): Dispositivos finales utilizados para probar la conectividad y acceder al servicio web (Disney+).
+- PC (PC1 y PC1): Dispositivos finales utilizados para probar la conectividad y acceder al servicio web (Disney+).
 - Smartphones: Dispositivos móviles conectados mediante red inalámbrica (WLAN).
 - Switch 2960-24TT (Switch1 y Switch2): Dispositivos encargados de interconectar los equipos dentro de la red local.
 - Router inalámbrico WRT300N: Permite la conexión WiFi, la asignación automática de direcciones IP (DHCP) y la salida hacia la red simulada.
@@ -18,8 +18,8 @@ Para la implementación de la red se utilizaron los siguientes dispositivos:
 ## 3. Tipo de Redes Implementadas
 Para la construccion de la red se implementaron los siguientes tipos de red:
 
-- LAN: Red local cableada que comunica PC(1 y 2), switch(1 y 2) y el servidor.
-- WLAN: Red inalámbrica creada por el router WRT300N para dispositivos móviles Smartphone(1 y 2).
+- LAN: Red local cableada que comunica PC (1 y 2), switch (1 y 2) y el servidor.
+- WLAN: Red inalámbrica creada por el router WRT300N para dispositivos móviles Smartphone (1 y 2).
 - WAN (simulada): Representada por el Cloud-PT, que simula la conexión hacia Internet.
 
 ## 4. Topología de Red
