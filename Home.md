@@ -22,5 +22,5 @@ En este reto, el equipo asume el rol de consultores de redes y comunicación de 
 ## 9. Conclusiones
 
 ## 10. Referencias (Formato IEEE)
-[1] Red Hat, “¿Qué es el streaming de datos?,” Red Hat, s. f. [En línea]. Disponible en: https://www.redhat.com/es/topics/integration/what-is-streaming-data. [Accedido: 16-feb-2026].
+[1] Red Hat, “¿Qué es el streaming de datos?,” Red Hat, s. f. [En línea]. Disponible en: https://www.redhat.com/es/topics/integration/what-is-streaming-data.
 
