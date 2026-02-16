@@ -8,11 +8,11 @@ En este reto, el equipo asume el rol de consultores de redes y comunicación de 
 ## 2. Elementos de Red Utilizados
 Para la implementación de la red se utilizaron los siguientes dispositivos:
 
-- PC (PC0 y PC1): Dispositivos finales utilizados para probar la conectividad y acceder al servicio web.
+- PC (PC0 y PC1): Dispositivos finales utilizados para probar la conectividad y acceder al servicio web (Disney+).
 - Smartphones: Dispositivos móviles conectados mediante red inalámbrica (WLAN).
 - Switch 2960-24TT (Switch1 y Switch2): Dispositivos encargados de interconectar los equipos dentro de la red local.
-- Router inalámbrico WRT300N: Permite la conexión WiFi, la asignación automática de direcciones IP (DHCP) y la salida hacia la red simulada.
-- Server-PT: Servidor configurado con IP estática y servicio HTTP activo para simular la plataforma de streaming.
+- Router inalámbrico WRT300N: Permite la conexión WiFi, la asignación automática de direcciones IP y la salida hacia la red simulada.
+- Server-PT: Servidor configurado con IP estática y servicio HTTP (protocolo de comunicación que permite cualquier intercambio de datos en la Web)[2] activo para simular la plataforma de streaming.
 - Cloud-PT: Representa la conexión a Internet dentro del entorno simulado.
 
 ## 3. Tipo de Redes Implementadas
@@ -31,4 +31,5 @@ Para la implementación de la red se utilizaron los siguientes dispositivos:
 
 ## 10. Referencias (Formato IEEE)
 [1] Red Hat, “¿Qué es el streaming de datos?,” Red Hat, s. f. [En línea]. Disponible en: https://www.redhat.com/es/topics/integration/what-is-streaming-data.
+[2] Mozilla Developer Network (MDN), “Descripción general de HTTP,” MDN Web Docs. [En línea]. Disponible en: https://developer.mozilla.org/es/docs/Web/HTTP/Guides/Overview.
 
