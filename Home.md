@@ -31,5 +31,6 @@ Para la implementación de la red se utilizaron los siguientes dispositivos:
 
 ## 10. Referencias (Formato IEEE)
 [1] Red Hat, “¿Qué es el streaming de datos?,” Red Hat, s. f. [En línea]. Disponible en: https://www.redhat.com/es/topics/integration/what-is-streaming-data.
+
 [2] Mozilla Developer Network (MDN), “Descripción general de HTTP,” MDN Web Docs. [En línea]. Disponible en: https://developer.mozilla.org/es/docs/Web/HTTP/Guides/Overview.
 
