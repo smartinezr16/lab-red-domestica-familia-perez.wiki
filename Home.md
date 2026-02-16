@@ -12,7 +12,7 @@ Para la implementación de la red se utilizaron los siguientes dispositivos:
 - Smartphones: Dispositivos móviles conectados mediante red inalámbrica (WLAN).
 - Switch 2960-24TT (Switch1 y Switch2): Dispositivos encargados de interconectar los equipos dentro de la red local.
 - Router inalámbrico WRT300N: Permite la conexión WiFi, la asignación automática de direcciones IP y la salida hacia la red simulada.
-- Server-PT: Servidor configurado con IP estática y servicio HTTP (protocolo de comunicación que permite cualquier intercambio de datos en la Web) [2] activo para simular la plataforma de streaming.
+- Server-PT: Servidor configurado con IP estática y servicio HTTP (protocolo de comunicación que permite cualquier intercambio de datos en la Web) [2]. Permite simular la plataforma de streaming.
 - Cloud-PT: Representa la conexión a Internet dentro del entorno simulado.
 
 ## 3. Tipo de Redes Implementadas
