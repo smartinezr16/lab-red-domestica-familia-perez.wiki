@@ -52,7 +52,10 @@ En la implementación de la red se utilizaron principalmente los siguientes prot
 - ICMP: En este proyecto se empleó ICMP a través del comando ping para verificar la conectividad entre los dispositivos de la red doméstica y el servidor. El comando ping envía mensajes ICMP Echo Request al servidor y espera una respuesta ICMP Echo Reply. La recepción exitosa de estas respuestas confirmó que el servidor era alcanzable y que la comunicación en la red estaba funcionando correctamente [5]. Para validar la conectividad de la red, se realizó una prueba desde el dispositivo PC1 utilizando el comando "ping 192.168.0.50"
 <img width="878" height="318" alt="ICMP" src="https://github.com/user-attachments/assets/ed52fec4-f017-45b9-9643-b7752200df23" />
 
-- HTTP: Se utilizó el protocolo HTTP para acceder al servicio web configurado en el servidor. Este protocolo permitió que los clientes (PCs y dispositivos móviles) enviaran solicitudes y recibieran la página web simulada.
+- HTTP: Se utilizó el protocolo HTTP para acceder al servicio web configurado en el servidor. Este protocolo permitió que los clientes (PCs y dispositivos móviles) enviaran solicitudes y recibieran la página web simulada. Primero verificamos que el servicio de HTTP este encendido (ON) en el Servidor (Server 0):
+<img width="881" height="395" alt="HTTP on" src="https://github.com/user-attachments/assets/d57d2f17-6523-4797-899c-cc27eb39f2cf" />
+Luego validamos con la url "http://192.168.0.50" en el dispositivo PC 2:
+<img width="880" height="712" alt="validacion http" src="https://github.com/user-attachments/assets/d55ff35c-6fdc-4217-b041-a75c693552cd" />
 
 ## 7. Validación de la Solución
 
