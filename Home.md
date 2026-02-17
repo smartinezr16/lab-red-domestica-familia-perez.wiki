@@ -66,7 +66,7 @@ Para comprender con mayor claridad en qué capa funcionaba cada protocolo, se co
 
 - HTTP: Se utilizó el protocolo HTTP para acceder al servicio web configurado en el servidor. Este protocolo permitió que los clientes (PC1, PC2, Smartphone1 y Smartphone2) enviaran solicitudes y recibieran la página web simulada. Primero verificamos que el servicio de HTTP este encendido (ON) en el Servidor (Server 0):
 <img width="881" height="395" alt="HTTP on" src="https://github.com/user-attachments/assets/d57d2f17-6523-4797-899c-cc27eb39f2cf" />
-Luego validamos con la url "http://192.168.0.50" en el dispositivo PC 2:
+- Luego validamos con la url "http://192.168.0.50" en el dispositivo PC 2:
 <img width="880" height="712" alt="validacion http" src="https://github.com/user-attachments/assets/d55ff35c-6fdc-4217-b041-a75c693552cd" />
 
 ## 7. Validación de la Solución
