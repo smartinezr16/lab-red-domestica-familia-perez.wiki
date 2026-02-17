@@ -65,7 +65,7 @@ Con la información comprendida sobre el SSID, se configuró la red inalámbrica
 
 - Router:
 <img width="885" height="719" alt="image" src="https://github.com/user-attachments/assets/895feb2d-423a-4893-bd59-c024c88df7b0" />
--Dispositivos:
+- Dispositivos conectados mediante WiFi:
 <img width="879" height="404" alt="image" src="https://github.com/user-attachments/assets/db6c8c18-625a-46b6-9096-e8bacdd67cf3" />
 <img width="878" height="407" alt="image" src="https://github.com/user-attachments/assets/20ce3aee-4a51-4286-8dfe-04bb455c1d5b" />
 
