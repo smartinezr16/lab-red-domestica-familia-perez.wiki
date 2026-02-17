@@ -61,12 +61,13 @@ Luego validamos con la url "http://192.168.0.50" en el dispositivo PC 2:
 Para comprobar el correcto funcionamiento de la red implementada, se realizaron pruebas de conectividad y acceso al servicio web desde los dispositivos de la red doméstica (PC1, PC2, Smarthphone1 y Smartphone2).
 
 - Desde cada dispositivo se ejecutó el siguiente comando "ping 192.168.0.50" en la consolade cada uno, donde 192.168.0.50 corresponde a la dirección IP estatica configurada en el servidor.
+Desde PC1:
 <img width="873" height="360" alt="Ping pc1" src="https://github.com/user-attachments/assets/e74719eb-1f57-48e4-96ab-fed82403088d" />
-
+Desde PC2:
 <img width="884" height="358" alt="Ping pc2" src="https://github.com/user-attachments/assets/175606c5-3010-4812-bccf-70b95d5b7fab" />
-
+Desde Smarthpone 1:
 <img width="883" height="358" alt="Smartphone 1" src="https://github.com/user-attachments/assets/41fdb85f-c578-4426-8c9b-32145d4a9951" />
-
+Desde Smarthpone 2:
 <img width="884" height="359" alt="Smartphone 2" src="https://github.com/user-attachments/assets/647029f3-2dce-4be7-aa26-9988c475e51e" />
 
 El resultado obtenido fue:
@@ -83,20 +84,20 @@ Esto confirma que:
 - El protocolo ICMP opera adecuadamente.
 
 Para comprobar el acceso al servicio Disney+, desde el navegador (Web Browser) de cada dispositivo de la red domestica se ingreso la sigiente dirección "http://192.168.0.50".
-
+Desde PC1:
 <img width="883" height="311" alt="Web pc1" src="https://github.com/user-attachments/assets/1ad95579-fe0f-4f59-9fe0-32a49d204a7e" />
-
+Desde PC2:
 <img width="882" height="294" alt="Web pc2" src="https://github.com/user-attachments/assets/45a25dab-81f7-445e-92d5-5bac874732bf" />
-
+Desde Smarthpone 1:
 <img width="878" height="291" alt="Web sm1" src="https://github.com/user-attachments/assets/28de95d5-417f-43af-a88f-f66dc1380bc8" />
-
+Desde Smarthpone 2:
 <img width="885" height="289" alt="Web 2" src="https://github.com/user-attachments/assets/6f068fd4-6471-4655-b3c7-48e74bf79cba" />
 
 La página web cargó correctamente, lo que demuestra que:
 
 - El servicio HTTP está activo en el servidor.  
 - Existe comunicación cliente-servidor.  
-- La red permite el intercambio de datos a nivel de aplicación.
+- La red permite que los dispositivos accedan correctamente al servicio web en este caso Disney+.
 
 ## 8. Desafíos Encontrados
 
