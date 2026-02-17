@@ -130,7 +130,7 @@ Posteriormente, se ingresó al router inalambrico donde se configuro como “Sta
 <img width="878" height="713" alt="image" src="https://github.com/user-attachments/assets/a361f7c6-2cfb-4a0b-9da0-676a12fc6e48" />
 
 ### Desafío 2: Activación del servicio HTTP en el servidor
-Luego de de asignar una direccion IP valida para el servidor y que respondiera al comando "ping", la página web no cargaba en el navegador. Se identificó que el servicio HTTP del servidor estaba desactivado (OFF). Fue necesario ingresar a la configuración del servidor y activar manualmente el servicio HTTP para permitir que los clientes (PC1, PC2, Smartphone1 y Smartphone 2) accedieran correctamente a la página web simulada.
+Luego de de asignar una direccion IP valida para el servidor y que respondiera al comando "ping", la página web no cargaba en el navegador. Se consulto a la Inteligencia Artificial (ChatGPT) por que ocurria esto y se nos ayudo a identificar que el servicio HTTP del servidor estaba desactivado (OFF). Fue necesario ingresar a la configuración del servidor y activar manualmente el servicio HTTP para permitir que los clientes (PC1, PC2, Smartphone1 y Smartphone 2) accedieran correctamente a la página web simulada.
 
 - Sercicio HTTP Off:
 <img width="879" height="717" alt="Captura de pantalla 2026-02-17 101345" src="https://github.com/user-attachments/assets/5f6d93f9-b017-482c-9cfd-434d8c2f2049" />
@@ -142,7 +142,7 @@ Luego de de asignar una direccion IP valida para el servidor y que respondiera a
 - Resultado en la web:
 <img width="881" height="323" alt="image" src="https://github.com/user-attachments/assets/ad8a68e4-b188-4dd9-bbee-468d67e5bdb9" />
 
-Luego de este ajuste pudimos ver la Web funcionando correctamente.
+Luego de seguir los pasos proporcionados por la IA pudimos ver la Web funcionando correctamente.
 
 ## 9. Conclusiones
 A partir del desarrollo de este laboratorio se logró diseñar e implementar una red doméstica funcional en Cisco Packet Tracer, integrando dispositivos cableados e inalámbricos dentro de una misma LAN.
@@ -167,3 +167,32 @@ Finalmente, la práctica permitió reforzar la comprensión de los modelos OSI y
 [5] Dotcom-Monitor, “¿Qué es un ping (ICMP)?,” Dotcom-Monitor. [En línea]. Disponible en: https://www.dotcom-monitor.com/es/aprende-con-dotcom-monitor/glosario/que-es-un-ping-icmp/.
 
 ## 11. Uso de Inteligencia Artificial
+Durante el desarrollo del laboratorio se utilizó la herramienta de Inteligencia Artificial ChatGPT (OpenAI) como apoyo teórico para aclarar conceptos técnicos relacionados con redes y configuración en Cisco Packet Tracer.
+
+### Consultas Realizadas
+El equipo consulto a la IA principalmente para:
+
+- Comprender la diferencia entre direcciones IP dinámicas (DHCP) y direcciones IP estáticas.
+
+- Entender cómo funciona el rango DHCP del router inalámbrico.
+
+- Determinar cómo asignar una IP estática al servidor sin generar conflictos.
+
+- Identificar por qué la página web no cargaba a pesar de que el servidor respondía al ping (se detectó que el servicio HTTP estaba desactivado).
+
+- Aclarar la relación entre los protocolos ICMP, HTTP y el modelo TCP/IP.
+
+- ¿Qué es TCP y como funciona en el modelo TCP/IP?
+
+### Validación de la Información
+Cada explicación fue validada mediante pruebas prácticas en Cisco Packet Tracer:
+
+- Se revisó directamente el rango DHCP en el router inalámbrico.
+
+- Se comprobó que la IP 192.168.0.50 estuviera dentro de la red y fuera del rango dinámico.
+
+- Se verificó que el servicio HTTP debía activarse manualmente para que la página web funcionara.
+
+- Se realizaron pruebas con el comando ping para confirmar conectividad real.
+
+Esto permitió al equipo confirmar que las explicaciones teóricas coincidían con el comportamiento práctico de la topología de red implementada.
