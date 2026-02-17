@@ -47,7 +47,8 @@ Servicios configurados:
 ## 6. Protocolos y Modelos
 En la implementación de la red se utilizaron principalmente los siguientes protocolos de seguridad y modelos de comunicación:
 
-- Modelo TCP/IP: Es el modelo base que permite la comunicación entre dispositivos en redes modernas. Organiza la transmisión de datos en diferentes capas, permitiendo que los equipos intercambien información correctamente dentro de la red.
+- Modelo TCP/IP: En el laboratorio se trabajó principalmente el modelo TCP/IP, ya que los protocolos utilizados (ICMP, HTTP y DHCP) pertenecen a este modelo. El modelo OSI se empleó como referencia conceptual para comprender en qué capa opera cada protocolo durante el proceso de comunicación.
+<img width="926" height="671" alt="image" src="https://github.com/user-attachments/assets/e341c499-eee5-4f70-93af-772e2d529d7e" />
 
 - ICMP: En este proyecto se empleó ICMP a través del comando ping para verificar la conectividad entre los dispositivos de la red doméstica y el servidor. El comando ping envía mensajes ICMP Echo Request al servidor y espera una respuesta ICMP Echo Reply. La recepción exitosa de estas respuestas confirmó que el servidor era alcanzable y que la comunicación en la red estaba funcionando correctamente [5]. Para validar la conectividad de la red, se realizó una prueba desde el dispositivo PC1 utilizando el comando "ping 192.168.0.50"
 <img width="878" height="318" alt="ICMP" src="https://github.com/user-attachments/assets/ed52fec4-f017-45b9-9643-b7752200df23" />
@@ -136,12 +137,23 @@ Luego de de asignar una direccion IP valida para el servidor y que respondiera a
 - Resultado en la web:
 <img width="875" height="715" alt="Captura de pantalla 2026-02-17 101427" src="https://github.com/user-attachments/assets/7a9eaaba-6401-4dfd-b4bd-95e546205951" />
 
--Servicio HTTP On:
+- Servicio HTTP On:
 <img width="879" height="713" alt="image" src="https://github.com/user-attachments/assets/e6b491d8-a28b-446b-84d1-614b94556c61" />
 - Resultado en la web:
 <img width="881" height="323" alt="image" src="https://github.com/user-attachments/assets/ad8a68e4-b188-4dd9-bbee-468d67e5bdb9" />
 
+Luego de este ajuste pudimos ver la Web funcionando correctamente.
+
 ## 9. Conclusiones
+A partir del desarrollo de este laboratorio se logró diseñar e implementar una red doméstica funcional en Cisco Packet Tracer, integrando dispositivos cableados e inalámbricos dentro de una misma LAN.
+
+Uno de los principales aprendizajes fue comprender la diferencia entre direcciones IP dinámicas (DHCP) y direcciones IP estáticas. Se entendió que los dispositivos cliente (PC1, PC2, Smartphone1 y Smartphone2) pueden utilizar DHCP para recibir automáticamente su configuración de red, lo que facilita la administración. Sin embargo, el servidor debe tener una dirección IP estática, ya que los clientes necesitan una dirección fija para poder localizarlo en nuestro caso se uso la IP "192.168.0.50". Si el servidor utilizara DHCP, su dirección podría cambiar y el servicio web dejaría de funcionar correctamente.
+
+Se validó la conectividad mediante el uso del protocolo ICMP a través del comando ping, comprobando la comunicación entre los dispositivos y el servidor. En seguida, se verificó el funcionamiento del servicio web mediante el protocolo HTTP, confirmando que la red permitía el acceso correcto a nivel de aplicación. Durante este proceso se comprendió que no es suficiente con que el servidor responda al ping (ICMP), ya que esto solo confirma conectividad básica. Para que la página web funcione correctamente, es necesario que el servicio HTTP esté activado directamente desde el servidor. Una vez encendido dicho servicio, los dispositivos pudieron acceder exitosamente a la página web.
+
+Adicionalmente, se configuró una red inalámbrica "Casa_Perez" con SSID definido desde el router, comprobando que los dispositivos móviles podían conectarse y recibir configuración automática de red.
+
+Finalmente, la práctica permitió reforzar la comprensión de los modelos OSI y TCP/IP, la interacción entre dispositivos dentro de una LAN/WLAN y el funcionamiento de los protocolos que hacen posible la comunicación entre clientes y servidores. Esto evidencia cómo una correcta configuración de red es fundamental para garantizar red estable, acceso continuo a los servicios y una experiencia satisfactoria para el usuario.
 
 ## 10. Referencias (Formato IEEE)
 [1] Red Hat, “¿Qué es el streaming de datos?,” Red Hat, s. f. [En línea]. Disponible en: https://www.redhat.com/es/topics/integration/what-is-streaming-data.
