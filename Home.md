@@ -58,6 +58,25 @@ Luego validamos con la url "http://192.168.0.50" en el dispositivo PC 2:
 <img width="880" height="712" alt="validacion http" src="https://github.com/user-attachments/assets/d55ff35c-6fdc-4217-b041-a75c693552cd" />
 
 ## 7. Validación de la Solución
+Para comprobar el correcto funcionamiento de la red implementada, se realizaron pruebas de conectividad y acceso al servicio web desde los dispositivos de la red doméstica.
+
+- Desde el dispositivo **PC1** se ejecutó el siguiente comando "ping 192.168.0.50" en la consola, donde **192.168.0.50** corresponde a la dirección IP configurada en el servidor:
+<img width="881" height="359" alt="PC1 PING" src="https://github.com/user-attachments/assets/f86ebed0-63af-42ed-9afe-7712375a6c41" />
+
+El resultado obtenido fue:
+
+- 4 paquetes enviados  
+- 4 paquetes recibidos  
+- 0% de pérdida  
+
+Esto confirma que:
+
+- La configuración IP es correcta.  
+- El servidor es alcanzable dentro de la red.  
+- Los switches (Switch1 y Switch2) están funcionando correctamente.  
+- El protocolo ICMP opera adecuadamente.
+
+En modo *Simulation* de Cisco Packet Tracer se verificó que los paquetes intercambiados corresponden a mensajes **ICMP Echo Request** y **ICMP Echo Reply**, evidenciando el funcionamiento del protocolo de diagnóstico de red.
 
 ## 8. Desafíos Encontrados
 
