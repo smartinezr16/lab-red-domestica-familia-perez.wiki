@@ -143,7 +143,7 @@ Posteriormente, se ingresó al router inalambrico donde se configuro como “Sta
 ### Desafío 2: Activación del servicio HTTP en el servidor
 Luego de de asignar una direccion IP valida para el servidor y que respondiera al comando "ping", la página web no cargaba en el navegador. Se consulto a la Inteligencia Artificial (ChatGPT) por que ocurria esto y se nos ayudo a identificar que el servicio HTTP del servidor estaba desactivado (OFF). Fue necesario ingresar a la configuración del servidor y activar manualmente el servicio HTTP para permitir que los clientes (PC1, PC2, Smartphone1 y Smartphone 2) accedieran correctamente a la página web simulada.
 
-- Sercicio HTTP Off:
+- Servicio HTTP Off:
 <img width="879" height="717" alt="Captura de pantalla 2026-02-17 101345" src="https://github.com/user-attachments/assets/5f6d93f9-b017-482c-9cfd-434d8c2f2049" />
 - Resultado en la web:
 <img width="875" height="715" alt="Captura de pantalla 2026-02-17 101427" src="https://github.com/user-attachments/assets/7a9eaaba-6401-4dfd-b4bd-95e546205951" />
