@@ -47,7 +47,18 @@ Servicios configurados:
 ## 6. Protocolos y Modelos
 En la implementación de la red se utilizaron principalmente los siguientes protocolos de seguridad y modelos de comunicación:
 
-- Modelo TCP/IP: En el laboratorio se trabajó principalmente el modelo TCP/IP, ya que los protocolos utilizados (ICMP, HTTP y DHCP) pertenecen a este modelo. El modelo OSI se empleó como referencia conceptual para comprender en qué capa opera cada protocolo durante el proceso de comunicación.
+- Modelo TCP/IP:En el desarrollo del laboratorio se trabajó principalmente bajo el modelo TCP/IP, ya que los protocolos implementados (HTTP, ICMP, TCP, IP y DHCP) pertenecen a este modelo y operan en sus diferentes capas.
+
+Para comprender con mayor claridad en qué capa funcionaba cada protocolo, se consultó como apoyo teórico a la Inteligencia Artificial (ChatGPT). A partir de esta consulta se entendió que:
+
+- HTTP opera en la capa de Aplicación y permite que los clientes soliciten y reciban la página web del servidor.
+
+- TCP opera en la capa de Transporte y garantiza que los datos lleguen completos y en orden.
+
+- IP e ICMP operan en la capa de Internet, donde IP se encarga del direccionamiento y ICMP permite verificar la conectividad mediante el comando ping.
+
+- DHCP opera en la capa de Aplicación y permite la asignación automática de direcciones IP a los dispositivos cliente. 
+
 <img width="926" height="671" alt="image" src="https://github.com/user-attachments/assets/e341c499-eee5-4f70-93af-772e2d529d7e" />
 
 - ICMP: En este proyecto se empleó ICMP a través del comando ping para verificar la conectividad entre los dispositivos de la red doméstica y el servidor. El comando ping envía mensajes ICMP Echo Request al servidor y espera una respuesta ICMP Echo Reply. La recepción exitosa de estas respuestas confirmó que el servidor era alcanzable y que la comunicación en la red estaba funcionando correctamente [5]. Para validar la conectividad de la red, se realizó una prueba desde el dispositivo PC1 utilizando el comando "ping 192.168.0.50"
@@ -183,6 +194,8 @@ El equipo consulto a la IA principalmente para:
 - Aclarar la relación entre los protocolos ICMP, HTTP y el modelo TCP/IP.
 
 - ¿Qué es TCP y como funciona en el modelo TCP/IP?
+
+- En una red doméstica configurada en Cisco Packet Tracer, ¿qué función cumple cada protocolo (HTTP, ICMP, TCP, IP y DHCP) dentro del modelo TCP/IP?
 
 ### Validación de la Información
 Cada explicación fue validada mediante pruebas prácticas en Cisco Packet Tracer:
