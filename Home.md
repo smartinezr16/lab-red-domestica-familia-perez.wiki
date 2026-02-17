@@ -62,8 +62,11 @@ Para comprobar el correcto funcionamiento de la red implementada, se realizaron 
 
 - Desde cada dispositivo se ejecutó el siguiente comando "ping 192.168.0.50" en la consolade cada uno, donde 192.168.0.50 corresponde a la dirección IP estatica configurada en el servidor.
 <img width="873" height="360" alt="Ping pc1" src="https://github.com/user-attachments/assets/e74719eb-1f57-48e4-96ab-fed82403088d" />
+
 <img width="884" height="358" alt="Ping pc2" src="https://github.com/user-attachments/assets/175606c5-3010-4812-bccf-70b95d5b7fab" />
+
 <img width="883" height="358" alt="Smartphone 1" src="https://github.com/user-attachments/assets/41fdb85f-c578-4426-8c9b-32145d4a9951" />
+
 <img width="884" height="359" alt="Smartphone 2" src="https://github.com/user-attachments/assets/647029f3-2dce-4be7-aa26-9988c475e51e" />
 
 El resultado obtenido fue:
@@ -78,6 +81,22 @@ Esto confirma que:
 - El servidor es alcanzable dentro de la red.  
 - Los switches (Switch1 y Switch2) están funcionando correctamente.  
 - El protocolo ICMP opera adecuadamente.
+
+Para comprobar el acceso al servicio Disney+, desde el navegador (Web Browser) de cada dispositivo de la red domestica se ingreso la sigiente dirección "http://192.168.0.50".
+
+<img width="883" height="311" alt="Web pc1" src="https://github.com/user-attachments/assets/1ad95579-fe0f-4f59-9fe0-32a49d204a7e" />
+
+<img width="882" height="294" alt="Web pc2" src="https://github.com/user-attachments/assets/45a25dab-81f7-445e-92d5-5bac874732bf" />
+
+<img width="878" height="291" alt="Web sm1" src="https://github.com/user-attachments/assets/28de95d5-417f-43af-a88f-f66dc1380bc8" />
+
+<img width="885" height="289" alt="Web 2" src="https://github.com/user-attachments/assets/6f068fd4-6471-4655-b3c7-48e74bf79cba" />
+
+La página web cargó correctamente, lo que demuestra que:
+
+- El servicio HTTP está activo en el servidor.  
+- Existe comunicación cliente-servidor.  
+- La red permite el intercambio de datos a nivel de aplicación.
 
 ## 8. Desafíos Encontrados
 
