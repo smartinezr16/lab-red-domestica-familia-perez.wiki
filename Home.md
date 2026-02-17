@@ -115,6 +115,19 @@ Posteriormente, se ingresó al router inalambrico donde se configuro como “Sta
 
 <img width="878" height="713" alt="image" src="https://github.com/user-attachments/assets/a361f7c6-2cfb-4a0b-9da0-676a12fc6e48" />
 
+### Desafío 2: Activación del servicio HTTP en el servidor
+Luego de de asignar una direccion IP valida para el servidor y que respondiera al comando "ping", la página web no cargaba en el navegador. Se identificó que el servicio HTTP del servidor estaba desactivado (OFF). Fue necesario ingresar a la configuración del servidor y activar manualmente el servicio HTTP para permitir que los clientes (PC1, PC2, Smartphone1 y Smartphone 2) accedieran correctamente a la página web simulada.
+
+- Sercicio HTTP Off:
+<img width="879" height="717" alt="Captura de pantalla 2026-02-17 101345" src="https://github.com/user-attachments/assets/5f6d93f9-b017-482c-9cfd-434d8c2f2049" />
+- Resultado en la web:
+<img width="875" height="715" alt="Captura de pantalla 2026-02-17 101427" src="https://github.com/user-attachments/assets/7a9eaaba-6401-4dfd-b4bd-95e546205951" />
+
+-Servicio HTTP On:
+<img width="879" height="713" alt="image" src="https://github.com/user-attachments/assets/e6b491d8-a28b-446b-84d1-614b94556c61" />
+- Resultado en la web:
+<img width="881" height="323" alt="image" src="https://github.com/user-attachments/assets/ad8a68e4-b188-4dd9-bbee-468d67e5bdb9" />
+
 ## 9. Conclusiones
 
 ## 10. Referencias (Formato IEEE)
