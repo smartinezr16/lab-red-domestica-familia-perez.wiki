@@ -4,7 +4,7 @@
 ## 1. Introducción
 Hoy en día, el acceso a servicios digitales como plataformas de streaming depende del correcto funcionamiento de las redes de comunicación y de una infraestructura bien diseñada. Los usuarios esperan experiencias rapidas y sin interrupciones, donde las aplicaciones respondan de manera casi inmediata y gestionen los datos de forma eficiente, ya que esto influye directamente en el rendimiento del servicio y en la satisfacción del cliente [1]. Para garantizar una conexión eficiente entre un usuario y un servidor remoto, es necesario comprender tanto la estructura física de la red como los protocolos que permiten la transmisión de datos.
 
-En este reto, el equipo asume el rol de consultores de redes y comunicación de datos con el objetivo de diseñar una topología que conecte el hogar de la familia Pérez con el servicio remoto de la plataforma Disney+. Para ello, se construirá una topología de red funcional en Cisco Packet Tracer que incluya la red LAN/WLAN del hogar, la simulación de internet mediante el Cloud-PT y el centro de datos correspondiente. Finalmente, se evaluará el flujo de datos al rededor de la topología de red utilizando herramientas como el comando ping y el navegador web (web browser), verificando que la comunicación cumpla con los protocolos establecidos en los modelos OSI y TCP/IP.
+En este reto, el equipo asume el rol de consultores de redes y comunicación de datos con el objetivo de diseñar una topología que conecte el hogar de la familia Pérez con el servicio remoto de la plataforma Disney+. Para ello, se construirá una topología de red funcional en Cisco Packet Tracer que incluya la red LAN/WLAN del hogar, la simulación de internet mediante el Cloud-PT y el centro de datos correspondiente. Finalmente, se evaluará el flujo de datos al rededor de la topología de red utilizando herramientas como el comando ping y el navegador web (web browser), verificando que la comunicación cumpla con los protocolos establecidos en el modelO TCP/IP.
 
 ## 2. Elementos de Red Utilizados
 Para la implementación de la red se utilizaron los siguientes dispositivos:
@@ -26,15 +26,15 @@ Para la construccion de la red se implementaron los siguientes tipos de red:
 ## 4. Topología de Red
 La topología implementada en la solución corresponde a una topología en estrella. En este tipo de red, todos los dispositivos se conectan directamente a un punto central en el caso de este experimento al Switch 1, que se encarga de gestionar la comunicación entre ellos. A diferencia de otras topologías como la de Bus que comparten el mismo canal, en la topología en estrella cada conexión es independiente, lo que facilita la organización, el control y la detección de fallos en la red [3].
 
-En el diseño propuesto, el Switch 1 cumple la función de dispositivo central, ya que a él se conectan directamente los computadores (PC 1 Y PC 2), el Router inalámbrico (WRT300N) y el segundo switch (Switch 2). Este segundo switch permite extender la red hacia el servidor, manteniendo una estructura centralizada. Esta configuración hace que la red sea más fácil de administrar, permite identificar problemas más rapido y mejora la comunicación entre los dispositivos.
+En el diseño propuesto, el Switch 1 cumple la función de dispositivo central, ya que a él se conectan directamente los computadores (PC1 Y PC2), el Router inalámbrico (WRT300N) y el segundo switch (Switch2). Este segundo switch permite extender la red hacia el servidor, manteniendo una estructura centralizada. Esta configuración hace que la red sea más fácil de administrar, permite identificar problemas más rapido y mejora la comunicación entre los dispositivos.
 <img width="863" height="526" alt="topologia" src="https://github.com/user-attachments/assets/aab75677-caef-4e1a-82eb-4b951f544c4b" />
 
 ## 5. Arquitectura y Servicios
 La arquitectura implementada corresponde al modelo Cliente–Servidor.
 
-Este modelo es el mismo que se utiliza en Internet, donde múltiples usuarios (clientes) se conectan a servidores para solicitar y recibir información. En este caso, los computadores (PC1 Y PC2) y dispositivos móviles (Smartphone 1 y Smartphone 2) actúan como clientes que envían solicitudes que pasan por el Switch 1 y Switch 2 llegando al servidor web configurado en la red.
+Este modelo es el mismo que se utiliza en Internet, donde múltiples usuarios (clientes) se conectan a servidores para solicitar y recibir información. En este caso, los computadores (PC1 Y PC2) y dispositivos móviles (Smartphone1 y Smartphone2) actúan como clientes que envían solicitudes que pasan por el Switch1 y Switch2 llegando al servidor web configurado en la red.
 
-Este modelo permite que varios clientes accedan simultáneamente a los servicios proporcionados por un servidor, lo cual es fundamental para aplicaciones modernas como plataformas de streaming [4].
+Este modelo permite que varios clientes accedan simultáneamente a los servicios proporcionados por un servidor, lo cual es fundamental para aplicaciones modernas como plataformas de streaming [4] en el caso del reto proporcionar acceso a Disney+ para la familia Perez.
 
 Servicios configurados:
 
@@ -64,7 +64,7 @@ Para comprender con mayor claridad en qué capa funcionaba cada protocolo, se co
 - ICMP: En este proyecto se empleó ICMP a través del comando ping para verificar la conectividad entre los dispositivos de la red doméstica y el servidor. El comando ping envía mensajes ICMP Echo Request al servidor y espera una respuesta ICMP Echo Reply. La recepción exitosa de estas respuestas confirmó que el servidor era alcanzable y que la comunicación en la red estaba funcionando correctamente [5]. Para validar la conectividad de la red, se realizó una prueba desde el dispositivo PC1 utilizando el comando "ping 192.168.0.50"
 <img width="878" height="318" alt="ICMP" src="https://github.com/user-attachments/assets/ed52fec4-f017-45b9-9643-b7752200df23" />
 
-- HTTP: Se utilizó el protocolo HTTP para acceder al servicio web configurado en el servidor. Este protocolo permitió que los clientes (PCs y dispositivos móviles) enviaran solicitudes y recibieran la página web simulada. Primero verificamos que el servicio de HTTP este encendido (ON) en el Servidor (Server 0):
+- HTTP: Se utilizó el protocolo HTTP para acceder al servicio web configurado en el servidor. Este protocolo permitió que los clientes (PC1, PC2, Smartphone1 y Smartphone2) enviaran solicitudes y recibieran la página web simulada. Primero verificamos que el servicio de HTTP este encendido (ON) en el Servidor (Server 0):
 <img width="881" height="395" alt="HTTP on" src="https://github.com/user-attachments/assets/d57d2f17-6523-4797-899c-cc27eb39f2cf" />
 Luego validamos con la url "http://192.168.0.50" en el dispositivo PC 2:
 <img width="880" height="712" alt="validacion http" src="https://github.com/user-attachments/assets/d55ff35c-6fdc-4217-b041-a75c693552cd" />
