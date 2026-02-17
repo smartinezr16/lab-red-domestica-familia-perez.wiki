@@ -34,7 +34,7 @@ La arquitectura implementada corresponde al modelo Cliente–Servidor.
 
 Este modelo es el mismo que se utiliza en Internet, donde múltiples usuarios (clientes) se conectan a servidores para solicitar y recibir información. En este caso, los computadores (PC1 Y PC2) y dispositivos móviles (Smartphone1 y Smartphone2) actúan como clientes que envían solicitudes que pasan por el Switch1 y Switch2 llegando al servidor web configurado en la red.
 
-Este modelo permite que varios clientes accedan simultáneamente a los servicios proporcionados por un servidor, lo cual es fundamental para aplicaciones modernas como plataformas de streaming [4] en el caso del reto proporcionar acceso a Disney+ para la familia Perez.
+Este modelo permite que varios clientes accedan simultáneamente a los servicios proporcionados por un servidor, lo cual es fundamental para aplicaciones modernas como plataformas de streaming [4]. En el caso del reto proporcionar acceso a Disney+ para la familia Perez.
 
 Servicios configurados:
 
@@ -166,18 +166,7 @@ Adicionalmente, se configuró una red inalámbrica "Casa_Perez" con SSID definid
 
 Finalmente, la práctica permitió reforzar la comprensión de los modelos OSI y TCP/IP, la interacción entre dispositivos dentro de una LAN/WLAN y el funcionamiento de los protocolos que hacen posible la comunicación entre clientes y servidores. Esto evidencia cómo una correcta configuración de red es fundamental para garantizar red estable, acceso continuo a los servicios y una experiencia satisfactoria para el usuario.
 
-## 10. Referencias (Formato IEEE)
-[1] Red Hat, “¿Qué es el streaming de datos?,” Red Hat, s. f. [En línea]. Disponible en: https://www.redhat.com/es/topics/integration/what-is-streaming-data.
-
-[2] Mozilla Developer Network (MDN), “Descripción general de HTTP,” MDN Web Docs. [En línea]. Disponible en: https://developer.mozilla.org/es/docs/Web/HTTP/Guides/Overview.
-
-[3] CloudMyLab, “Star Network Topology,” CloudMyLab Blog. [En línea]. Disponible en: https://blog.cloudmylab.com/star-network-topology.
-
-[4] InfraNetworking, “Modelo cliente-servidor,” InfraNetworking Blog. [En línea]. Disponible en: https://blog.infranetworking.com/modelo-cliente-servidor/#Importancia_del_modelo_cliente_servidor.
-
-[5] Dotcom-Monitor, “¿Qué es un ping (ICMP)?,” Dotcom-Monitor. [En línea]. Disponible en: https://www.dotcom-monitor.com/es/aprende-con-dotcom-monitor/glosario/que-es-un-ping-icmp/.
-
-## 11. Uso de Inteligencia Artificial
+## 10. Uso de Inteligencia Artificial
 Durante el desarrollo del laboratorio se utilizó la herramienta de Inteligencia Artificial ChatGPT (OpenAI) como apoyo teórico para aclarar conceptos técnicos relacionados con redes y configuración en Cisco Packet Tracer.
 
 ### Consultas Realizadas
@@ -209,3 +198,14 @@ Cada explicación fue validada mediante pruebas prácticas en Cisco Packet Trace
 - Se realizaron pruebas con el comando ping para confirmar conectividad real.
 
 Esto permitió al equipo confirmar que las explicaciones teóricas coincidían con el comportamiento práctico de la topología de red implementada.
+
+## 11. Referencias (Formato IEEE)
+[1] Red Hat, “¿Qué es el streaming de datos?,” Red Hat, s. f. [En línea]. Disponible en: https://www.redhat.com/es/topics/integration/what-is-streaming-data.
+
+[2] Mozilla Developer Network (MDN), “Descripción general de HTTP,” MDN Web Docs. [En línea]. Disponible en: https://developer.mozilla.org/es/docs/Web/HTTP/Guides/Overview.
+
+[3] CloudMyLab, “Star Network Topology,” CloudMyLab Blog. [En línea]. Disponible en: https://blog.cloudmylab.com/star-network-topology.
+
+[4] InfraNetworking, “Modelo cliente-servidor,” InfraNetworking Blog. [En línea]. Disponible en: https://blog.infranetworking.com/modelo-cliente-servidor/#Importancia_del_modelo_cliente_servidor.
+
+[5] Dotcom-Monitor, “¿Qué es un ping (ICMP)?,” Dotcom-Monitor. [En línea]. Disponible en: https://www.dotcom-monitor.com/es/aprende-con-dotcom-monitor/glosario/que-es-un-ping-icmp/.
