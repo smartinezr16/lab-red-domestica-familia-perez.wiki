@@ -101,6 +101,18 @@ La página web cargó correctamente, lo que demuestra que:
 
 ## 8. Desafíos Encontrados
 
+Durante el desarrollo del prototipo en Cisco Packet Tracer se presentaron algunos desafíos, que permitieron al equipo investigar y comprender el funcionamiento e intercambio de datos de una topologia para proporcionar un servicio web.
+
+### Desafío 1: Configuración del direccionamiento IP
+Inicialmente no se tenía conocimiento claro sobre el uso de direcciones IP dinámicas (DHCP) y direcciones IP estáticas (Static), por lo que surgieron dudas sobre cómo configurarlas correctamente dentro de la red.
+
+Fue necesario comprender cómo funciona el rango DHCP del router, cómo identificarlo en la configuración (DHCP Server Settings) y cómo seleccionar una dirección IP fija para el servidor sin generar conflictos.
+
+Para aclarar estos conceptos, se hizo uso de Inteligencia Artificial (ChatGPT). A través de esta herramienta se explicó la diferencia entre direccionamiento dinámico y estático, así como la importancia de elegir una IP fuera del rango asignado automáticamente por el DHCP.
+
+Posteriormente, la información fue validada en Cisco Packet Tracer ingresando al router inalámbrico y revisando el "Starting IP Address" y el número máximo de usuarios definidos en el servidor DHCP. Con base en esta verificación, se seleccionó la dirección IP 192.168.0.50 para el servidor, asegurando que estuviera dentro de la red 192.168.0.0 y la mascara: : 255.255.255.0, pero fuera del rango dinámico, evitando así conflictos con los dispositivos configurados automáticamente.
+<img width="878" height="713" alt="image" src="https://github.com/user-attachments/assets/a361f7c6-2cfb-4a0b-9da0-676a12fc6e48" />
+
 ## 9. Conclusiones
 
 ## 10. Referencias (Formato IEEE)
