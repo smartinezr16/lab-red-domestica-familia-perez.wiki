@@ -58,6 +58,18 @@ Luego validamos con la url "http://192.168.0.50" en el dispositivo PC 2:
 <img width="880" height="712" alt="validacion http" src="https://github.com/user-attachments/assets/d55ff35c-6fdc-4217-b041-a75c693552cd" />
 
 ## 7. Validación de la Solución
+
+### Configuración SSID
+Para comprender el concepto de SSID y su función dentro de una red inalámbrica, se utilizó la herramienta de Inteligencia Artificial (ChatGPT) como apoyo teórico. A través de esta consulta se aclaró que el SSID corresponde al nombre visible de la red WiFi y que debe configurarse desde la sección "Wireless – Basic Wireless Settings" del router.
+Con la información comprendida sobre el SSID, se configuró la red inalámbrica con el nombre "Casa_Perez" en modo abierto (sin autenticación) para simplificar el funcionamiento en la practica del laboratorio, permitiendo que los dispositivos móviles la localizaran, se conectaran automáticamente y recibieran dirección IP mediante DHCP, confirmando así el correcto funcionamiento de la red WLAN.
+
+- Router:
+<img width="885" height="719" alt="image" src="https://github.com/user-attachments/assets/895feb2d-423a-4893-bd59-c024c88df7b0" />
+-Dispositivos:
+<img width="879" height="404" alt="image" src="https://github.com/user-attachments/assets/db6c8c18-625a-46b6-9096-e8bacdd67cf3" />
+<img width="878" height="407" alt="image" src="https://github.com/user-attachments/assets/20ce3aee-4a51-4286-8dfe-04bb455c1d5b" />
+
+### Pruebas de Conectividad con Ping
 Para comprobar el correcto funcionamiento de la red implementada, se realizaron pruebas de conectividad y acceso al servicio web desde los dispositivos de la red doméstica (PC1, PC2, Smarthphone1 y Smartphone2).
 
 - Desde cada dispositivo se ejecutó el siguiente comando "ping 192.168.0.50" en la consolade cada uno, donde 192.168.0.50 corresponde a la dirección IP estatica configurada en el servidor.
@@ -83,6 +95,7 @@ Esto confirma que:
 - Los switches (Switch1 y Switch2) están funcionando correctamente.  
 - El protocolo ICMP opera adecuadamente.
 
+### Acceso desde el Navegador
 Para comprobar el acceso al servicio Disney+, desde el navegador (Web Browser) de cada dispositivo de la red domestica se ingreso la sigiente dirección "http://192.168.0.50".
 
 <img width="883" height="311" alt="Web pc1" src="https://github.com/user-attachments/assets/1ad95579-fe0f-4f59-9fe0-32a49d204a7e" />
@@ -141,4 +154,4 @@ Luego de de asignar una direccion IP valida para el servidor y que respondiera a
 
 [5] Dotcom-Monitor, “¿Qué es un ping (ICMP)?,” Dotcom-Monitor. [En línea]. Disponible en: https://www.dotcom-monitor.com/es/aprende-con-dotcom-monitor/glosario/que-es-un-ping-icmp/.
 
-
+## 11. Uso de Inteligencia Artificial
