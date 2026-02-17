@@ -111,6 +111,8 @@ Fue necesario comprender cómo funciona el rango DHCP del router, cómo identifi
 Para aclarar estos conceptos, se hizo uso de Inteligencia Artificial (ChatGPT). A través de esta herramienta se explicó la diferencia entre direccionamiento dinámico y estático, así como la importancia de elegir una IP fuera del rango asignado automáticamente por el DHCP.
 
 Posteriormente, la información fue validada en Cisco Packet Tracer ingresando al router inalámbrico y revisando el "Starting IP Address" y el número máximo de usuarios definidos en el servidor DHCP. Con base en esta verificación, se seleccionó la dirección IP 192.168.0.50 para el servidor, asegurando que estuviera dentro de la red 192.168.0.0 y la mascara: : 255.255.255.0, pero fuera del rango dinámico, evitando así conflictos con los dispositivos configurados automáticamente.
+<img width="880" height="280" alt="image" src="https://github.com/user-attachments/assets/72026203-4807-49f8-a34f-3554c19cb91c" />
+
 <img width="878" height="713" alt="image" src="https://github.com/user-attachments/assets/a361f7c6-2cfb-4a0b-9da0-676a12fc6e48" />
 
 ## 9. Conclusiones
