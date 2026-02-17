@@ -1,5 +1,5 @@
 # Red Doméstica de Streaming - Familia Pérez 
-## Presentado por: Daniel David Gutierrez, Manuel Cardozo, Santiago Martinez
+###Presentado por: Daniel David Gutierrez, Manuel Cardozo, Santiago Martinez
 
 ## 1. Introducción
 Hoy en día, el acceso a servicios digitales como plataformas de streaming depende del correcto funcionamiento de las redes de comunicación y de una infraestructura bien diseñada. Los usuarios esperan experiencias rapidas y sin interrupciones, donde las aplicaciones respondan de manera casi inmediata y gestionen los datos de forma eficiente, ya que esto influye directamente en el rendimiento del servicio y en la satisfacción del cliente [1]. Para garantizar una conexión eficiente entre un usuario y un servidor remoto, es necesario comprender tanto la estructura física de la red como los protocolos que permiten la transmisión de datos.
